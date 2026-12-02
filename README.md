@@ -1,5 +1,15 @@
 # submodule-hook
 
+> ## ⚠️ This project has moved to [voohook](https://github.com/AndrewZakh/voohook)
+>
+> submodule-hook lives on as voohook's **submodule** domain, merged with
+> auto-version-hook into one tool: `pip install voohook` — same config, same
+> semantics, one owl. This repository is frozen at
+> [v0.3.0](https://github.com/AndrewZakh/auto-submodule/releases/tag/v0.3.0)
+> and stays clonable: existing `rev:` pins and
+> `pip install git+https://github.com/AndrewZakh/auto-submodule.git`
+> keep working.
+
 [![tests](https://github.com/AndrewZakh/auto-submodule/actions/workflows/tests.yml/badge.svg)](https://github.com/AndrewZakh/auto-submodule/actions/workflows/tests.yml)
 [![version-check](https://github.com/AndrewZakh/auto-submodule/actions/workflows/version-check.yml/badge.svg)](https://github.com/AndrewZakh/auto-submodule/actions/workflows/version-check.yml)
 
